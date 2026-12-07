@@ -1,10 +1,10 @@
 **Ex.No.3-Scenario-Based Report Development Utilizing Diverse Prompting Techniques for the the following Prompt Engineering types with examples - Straightforward Prompts - Tabular Format Prompting - Missing Word Prompting - Preceding Question Prompting.**
 
-**NAME: PRIYANKA S**
+**NAME: MITHRASHREE U**
 
-**REGISTER NUMBER: 212224040255**
+**REGISTER NUMBER: 212225060154**
 
-**DATE: 05/12/26**
+**DATE: 07/12/26**
 
 
 **Prompt types covered:** Straightforward Prompts · Tabular Format Prompting · Preceding Question Prompting · Missing Word Prompting
